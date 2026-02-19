@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>AquaLife | Marine Ecosystem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="Style4.css">
+</head>
+<body class="bg-[#001219] text-[#e9d8a6] overflow-x-hidden">
+
+    <div id="bubble-container" class="fixed inset-0 pointer-events-none z-0"></div>
+
+    <header class="fixed top-0 w-full z-50 glass">
+        <nav class="container mx-auto px-5 py-4 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-bold text-white tracking-widest uppercase">
+                Aqua<span class="text-cyan-400">Life</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-8 text-sm uppercase font-semibold">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#project" class="nav-link">Project</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white text-2xl z-[60]" id="menu-btn" aria-label="Toggle Menu">
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </button>
+        </nav>
+
+    <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-black/95 flex flex-col items-center justify-center space-y-8 text-2xl uppercase font-bold tracking-widest translate-x-full transition-transform duration-300 md:hidden">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#team" class="mobile-nav-link">Team</a>
+            <a href="#project" class="mobile-nav-link">Project</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </header>
+
+    <section id="home" class="min-h-screen flex items-center justify-center relative px-6 hero-section">
+
+    <div class="hero-overlay"></div>
+
+    <div class="text-center z-10 pt-20 animate-fadeIn">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold mb-4 wave-text">
+            Aquatic World
+        </h1>
+
+        <p class="text-lg md:text-2xl max-w-2xl mx-auto text-cyan-100 mb-6">
+            Exploring the depths and preserving the delicate lifecycle of our oceans.
+        </p>
+
+        <a href="#about"
+        class="hero-btn">
+        Explore Ecosystem
+        </a>
+    </div>
+
+</section>
+
+
+    <section id="about" class="py-16 bg-[#001219]">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+    <div class="glass-card p-8 rounded-2xl card-hover">
+        <h3 class="card-title">Epipelagic Zone</h3>
+        <p class="card-text">
+            The sunlight zone where most marine life exists. Supports photosynthesis and biodiversity.
+        </p>
+    </div>
+
+    <div class="glass-card p-8 rounded-2xl card-hover">
+        <h3 class="card-title">Mesopelagic Zone</h3>
+        <p class="card-text">
+            The twilight zone with faint sunlight. Home to bioluminescent creatures.
+        </p>
+    </div>
+
+    <div class="glass-card p-8 rounded-2xl card-hover">
+        <h3 class="card-title">Bathypelagic Zone</h3>
+        <p class="card-text">
+            Deep dark ocean zone with extreme pressure and mysterious creatures.
+        </p>
+    </div>
+</div>
+    </section>
+
+    <section id="project" class="py-16 ocean-gradient">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 text-white">
+                <h2 class="text-3xl font-bold mb-3">The Life Cycle</h2>
+            </div>
+            <div class="grid grid-cols-2 md:flex md:justify-center gap-8 text-center">
+                <div class="cycle-item">
+                    <div class="icon-blob w-16 h-16 md:w-20 md:h-20 bg-cyan-500 mx-auto flex items-center justify-center"><i class="fas fa-microscope text-xl"></i></div>
+                    <h4 class="text-xs md:text-sm font-bold mt-2">Plankton</h4>
+                </div>
+                <div class="cycle-item">
+                    <div class="icon-blob w-16 h-16 md:w-20 md:h-20 bg-teal-500 mx-auto flex items-center justify-center"><i class="fas fa-shrimp text-xl"></i></div>
+                    <h4 class="text-xs md:text-sm font-bold mt-2">Krill</h4>
+                </div>
+                <div class="cycle-item">
+                    <div class="icon-blob w-16 h-16 md:w-20 md:h-20 bg-blue-600 mx-auto flex items-center justify-center"><i class="fas fa-fish text-xl"></i></div>
+                    <h4 class="text-xs md:text-sm font-bold mt-2">Fish</h4>
+                </div>
+                <div class="cycle-item">
+                    <div class="icon-blob w-16 h-16 md:w-20 md:h-20 bg-indigo-700 mx-auto flex items-center justify-center"><i class="fas fa-shark text-xl"></i></div>
+                    <h4 class="text-xs md:text-sm font-bold mt-2">Predator</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section Placeholder -->
+    <section id="team" class="py-24 bg-[#001219]">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-12">Team</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="team-card">
+                    <a href="Preeti.html">
+                    <img src="file:///C:/Bhumika%20(P)/Preeti.jpeg" alt="Team" class="grayscale group-hover:grayscale-0 transition duration-500">
+                </a>
+                    <div class="team-overlay">
+                          <h3>Preeti</h3>
+                           </div>
+                           </div>
+                <div class="team-card">
+                    <a href="Bhumika.html">
+                    <img src="file:///C:/Users/Anshika/Pictures/bhumi.jpg" alt="Team" class="grayscale group-hover:grayscale-0 transition duration-500">
+                    </a> 
+                    <div class="team-overlay">
+                          <h3>Bhumika</h3>
+                           </div>
+                </div>
+                <div class="team-card">
+                    <a href="Anushka.html">
+                    <img src="file:///C:/Bhumika%20(P)/Anushka.jpeg" alt="Team" class="grayscale group-hover:grayscale-0 transition duration-500">
+                    </a>
+                    <div class="team-overlay">
+                          <h3>Anushka</h3>
+                           </div>
+                </div>
+                </div>
+                </div>
+    </section>
+
+    <footer id="contact" class="bg-black py-10 border-t border-cyan-900/40">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center space-x-10 mb-6">
+                <a href="#" class="text-3xl text-[#25D366] hover:scale-110"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="text-3xl text-[#E1306C] hover:scale-110"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="text-xs text-gray-500 uppercase tracking-widest">&copy; 2026 AquaLife Team</p>
+        </div>
+    </footer>
+
+    <script src="Script4.js"></script>
+</body>
+</html>
